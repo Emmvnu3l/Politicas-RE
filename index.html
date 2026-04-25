@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad | Red Ella</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <style>
+        :root {
+            --brand-primary: #0f766e;
+            --brand-light: #e6fffa;
+            --brand-border: #99f6e4;
+            --bg-color: #f8fafc;
+            --text-main: #334155;
+            --text-heading: #0f172a;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.7;
+            position: relative;
+        }
+
+        /* Smooth scrolling para los anclajes */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, #ffffff 0%, #eef2ff 100%);
+            padding: 4rem 0 3rem;
+            border-bottom: 1px solid #e2e8f0;
+            margin-bottom: 3rem;
+        }
+
+        .badge-custom {
+            background-color: var(--brand-light);
+            color: var(--brand-primary);
+            border: 1px solid var(--brand-border);
+            padding: 0.5em 1em;
+            font-weight: 600;
+            border-radius: 50rem;
+        }
+
+        /* Contenido Principal */
+        h1, h2, h3 {
+            color: var(--text-heading);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        h2 i {
+            color: var(--brand-primary);
+            font-size: 1.25rem;
+        }
+
+        .policy-card {
+            background: #ffffff;
+            border-radius: 1rem;
+            border: 1px solid #e2e8f0;
+            padding: 2.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        }
+
+        /* Sidebar Navigation */
+        .toc-sidebar {
+            position: sticky;
+            top: 2rem;
+            max-height: calc(100vh - 4rem);
+            overflow-y: auto;
+        }
+
+        .nav-pills .nav-link {
+            color: #64748b;
+            border-radius: 0.5rem;
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+
+        .nav-pills .nav-link:hover {
+            background-color: #f1f5f9;
+            color: var(--text-heading);
+        }
+
+        .nav-pills .nav-link.active {
+            background-color: var(--brand-light);
+            color: var(--brand-primary);
+            font-weight: 600;
+        }
+
+        /* Elementos de UI */
+        .alert-note {
+            background-color: #fffbeb;
+            border-left: 4px solid #f59e0b;
+            color: #92400e;
+            border-radius: 0.5rem;
+        }
+
+        a {
+            color: var(--brand-primary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: #042f2e;
+            text-decoration: underline;
+        }
+
+        /* Botón Volver Arriba */
+        #btn-back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: none;
+            background-color: var(--brand-primary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            z-index: 1000;
+            transition: transform 0.2s;
+        }
+
+        #btn-back-to-top:hover {
+            transform: translateY(-3px);
+            background-color: #0d5f58;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 991.98px) {
+            .toc-sidebar {
+                position: relative;
+                top: 0;
+                max-height: none;
+                margin-bottom: 2rem;
+            }
+            .policy-card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#toc-nav" data-bs-smooth-scroll="true" tabindex="0">
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <span class="badge-custom mb-3 d-inline-block">Red Ella</span>
+            <h1 class="display-5 fw-bold mb-3">Política de Privacidad</h1>
+            <p class="text-muted mb-0">
+                <i class="bi bi-calendar3 me-2"></i>Fecha de entrada en vigencia: 24 de abril de 2026
+            </p>
+        </div>
+    </header>
+
+    <main class="container mb-5">
+        <div class="row">
+            
+            <aside class="col-lg-4 col-xl-3">
+                <nav id="toc-nav" class="toc-sidebar bg-white p-4 rounded-4 border">
+                    <h5 class="fs-6 fw-bold mb-3 text-uppercase text-muted tracking-wider">Índice</h5>
+                    <ul class="nav nav-pills flex-column">
+                        <li class="nav-item"><a class="nav-link" href="#intro">Introducción</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#responsable">1. Responsable</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#datos">2. Datos recopilados</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#finalidades">3. Finalidades</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#base-legal">4. Base legal</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#comparticion">5. Compartición</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#transferencias">6. Transferencias</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#conservacion">7. Conservación</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#seguridad">8. Seguridad</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#derechos">9. Tus derechos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#cookies">10. Cookies</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#menores">11. Menores de edad</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#cambios">12. Cambios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">13. Contacto</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <div class="col-lg-8 col-xl-9 mt-4 mt-lg-0">
+                <article class="policy-card">
+                    
+                    <section id="intro" class="mb-5">
+                        <p class="lead">
+                            En <strong>Red Ella</strong> valoramos y protegemos la privacidad de las personas usuarias. Esta Política de Privacidad explica qué datos recopilamos, para qué los usamos, con quién los compartimos y los derechos que puedes ejercer respecto de tu información personal.
+                        </p>
+                    </section>
+
+                    <section id="responsable">
+                        <h2><i class="bi bi-building"></i> 1. Responsable del tratamiento</h2>
+                        <p>El responsable del tratamiento de datos personales es <strong>Red Ella</strong>.</p>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-envelope-at me-2 text-secondary"></i> Correo de privacidad: <a href="mailto:privacidad@redella.cl">privacidad@redella.cl</a></li>
+                            <li><i class="bi bi-headset me-2 text-secondary"></i> Canal de soporte: <a href="mailto:soporte@redella.cl">soporte@redella.cl</a></li>
+                        </ul>
+                    </section>
+
+                    <section id="datos">
+                        <h2><i class="bi bi-database"></i> 2. Datos que podemos recopilar</h2>
+                        <ul>
+                            <li><strong>Datos de identificación:</strong> nombre, correo electrónico, teléfono.</li>
+                            <li><strong>Datos de cuenta:</strong> credenciales, historial de acceso y configuraciones.</li>
+                            <li><strong>Datos técnicos:</strong> dirección IP, navegador, sistema operativo, logs técnicos.</li>
+                            <li><strong>Datos funcionales:</strong> solicitudes de envío de códigos de verificación y su estado.</li>
+                            <li><strong>Datos de soporte:</strong> consultas, reclamos y comunicaciones con el equipo.</li>
+                        </ul>
+                    </section>
+
+                    <section id="finalidades">
+                        <h2><i class="bi bi-bullseye"></i> 3. Finalidades del tratamiento</h2>
+                        <ul>
+                            <li>Prestar y mantener los servicios ofrecidos por Red Ella.</li>
+                            <li>Verificar identidad de usuarios mediante códigos de seguridad.</li>
+                            <li>Enviar notificaciones operativas (por ejemplo, mensajes de WhatsApp).</li>
+                            <li>Prevenir fraude, abuso, accesos no autorizados e incidentes de seguridad.</li>
+                            <li>Cumplir obligaciones legales y regulatorias aplicables.</li>
+                            <li>Mejorar el rendimiento, estabilidad y experiencia de uso de la plataforma.</li>
+                        </ul>
+                    </section>
+
+                    <section id="base-legal">
+                        <h2><i class="bi bi-file-earmark-ruled"></i> 4. Base legal</h2>
+                        <p>Tratamos datos personales sobre la base de una o más de las siguientes causales: consentimiento de la persona usuaria, ejecución de la relación contractual, cumplimiento de obligaciones legales e interés legítimo en seguridad y continuidad operacional.</p>
+                    </section>
+
+                    <section id="comparticion">
+                        <h2><i class="bi bi-share"></i> 5. Compartición de datos</h2>
+                        <p>Podemos compartir información estrictamente necesaria con proveedores tecnológicos que participan en la prestación del servicio (por ejemplo, servicios de infraestructura, mensajería y analítica operativa), bajo obligaciones de confidencialidad y seguridad.</p>
+                        <p>También podremos divulgar información cuando sea requerido por autoridad competente o normativa aplicable.</p>
+                    </section>
+
+                    <section id="transferencias">
+                        <h2><i class="bi bi-globe-americas"></i> 6. Transferencias internacionales</h2>
+                        <p>Algunos proveedores pueden operar fuera de tu país de residencia. Cuando corresponda, Red Ella adopta medidas contractuales y técnicas razonables para resguardar la información.</p>
+                    </section>
+
+                    <section id="conservacion">
+                        <h2><i class="bi bi-hourglass-split"></i> 7. Conservación de datos</h2>
+                        <p>Conservamos los datos solo durante el tiempo necesario para cumplir las finalidades indicadas en esta política, obligaciones legales, auditoría y resolución de controversias.</p>
+                    </section>
+
+                    <section id="seguridad">
+                        <h2><i class="bi bi-shield-check"></i> 8. Seguridad de la información</h2>
+                        <p>Aplicamos medidas técnicas, organizativas y administrativas razonables para proteger los datos personales contra acceso no autorizado, pérdida, alteración o divulgación. Ningún sistema es totalmente infalible, por lo que recomendamos usar credenciales seguras y mantener buenas prácticas de seguridad digital.</p>
+                    </section>
+
+                    <section id="derechos">
+                        <h2><i class="bi bi-person-gear"></i> 9. Derechos de las personas usuarias</h2>
+                        <p>Dependiendo de la jurisdicción aplicable, puedes solicitar acceso, rectificación, actualización, eliminación, oposición o limitación del tratamiento de tus datos, y revocar consentimientos otorgados cuando corresponda.</p>
+                        <p>Para ejercer estos derechos, escribe a <a href="mailto:privacidad@redella.cl">privacidad@redella.cl</a>.</p>
+                    </section>
+
+                    <section id="cookies">
+                        <h2><i class="bi bi-browser-chrome"></i> 10. Cookies y tecnologías similares</h2>
+                        <p>Red Ella puede utilizar cookies o tecnologías equivalentes para funciones esenciales, seguridad, medición de rendimiento y mejora del servicio. Puedes ajustar preferencias desde tu navegador cuando sea aplicable.</p>
+                    </section>
+
+                    <section id="menores">
+                        <h2><i class="bi bi-person-badge"></i> 11. Menores de edad</h2>
+                        <p>Nuestros servicios no están dirigidos deliberadamente a menores de edad sin autorización de representante legal. Si detectas un tratamiento improcedente, contáctanos para revisar y adoptar medidas.</p>
+                    </section>
+
+                    <section id="cambios">
+                        <h2><i class="bi bi-arrow-repeat"></i> 12. Cambios a esta política</h2>
+                        <p>Podemos actualizar esta Política de Privacidad para reflejar cambios legales, técnicos u operativos. Publicaremos la versión vigente con su fecha de actualización.</p>
+                    </section>
+
+                    <section id="contacto">
+                        <h2><i class="bi bi-chat-dots"></i> 13. Contacto</h2>
+                        <p>Si tienes dudas sobre esta política o sobre el tratamiento de tus datos personales, puedes escribir a: <a href="mailto:privacidad@redella.cl">privacidad@redella.cl</a>.</p>
+                    </section>
+
+                    <hr class="my-5 text-muted">
+
+                    <div class="alert alert-note p-4 mb-0" role="alert">
+                        <strong><i class="bi bi-exclamation-triangle-fill me-2"></i>Nota Legal:</strong> Este documento es una base operativa y debe ser revisado por asesoría legal para alinearlo plenamente a la normativa aplicable en tu jurisdicción y al modelo de negocio final.
+                    </div>
+
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-white border-top py-4 mt-auto">
+        <div class="container text-center text-muted small">
+            &copy; <span id="year"></span> Red Ella. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <button type="button" class="btn btn-floating" id="btn-back-to-top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Establecer el año actual dinámicamente en el footer
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        // Lógica del botón "Volver Arriba"
+        let mybutton = document.getElementById("btn-back-to-top");
+
+        window.onscroll = function () {
+            scrollFunction();
+        };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                mybutton.style.display = "block";
+            } else {
+                mybutton.style.display = "none";
+            }
+        }
+
+        mybutton.addEventListener("click", function() {
+            document.body.scrollTop = 0; // Para Safari
+            document.documentElement.scrollTop = 0; // Para Chrome, Firefox, IE y Opera
+        });
+    </script>
+</body>
+</html>
